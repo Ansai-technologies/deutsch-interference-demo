@@ -1,0 +1,32 @@
+# Included files
+
+- `.github/workflows/ci.yml` — continuous integration.
+- `.github/workflows/stale.yml` — weekly stale issue and pull request maintenance.
+- `.github/ISSUE_TEMPLATE/backend-proposal.md` — structured backend proposal issue.
+- `.gitignore` — local and generated files excluded from Git.
+- `LICENSE` — MIT license.
+- `README.md` — explanation, flow, setup, expected results, sources, and AI declaration.
+- `CONTRIBUTING.md` — developer workflow and new-backend contract.
+- `.github/pull_request_template.md` — pull request review checklist.
+- `requirements-benchmark.txt` — optional dependencies for chart generation.
+- `PROJECT_LOG.md` — rough take, research correction, build criteria, and outcome template.
+- `GITHUB_CHECKLIST.md` — commands and checks for publishing.
+- `FILES.md` — this manifest.
+- `pyproject.toml` — package metadata, dependencies, CLI entry point, and pytest configuration.
+- `requirements.txt` — direct pip installation list.
+- `src/deutsch_interference/__init__.py` — package metadata.
+- `src/deutsch_interference/circuit.py` — oracle and circuit construction.
+- `src/deutsch_interference/gates.py` — semantic PhaseKickbackGate extension.
+- `src/deutsch_interference/experiment.py` — simulation, statevector capture, serialization, and CLI.
+- `src/deutsch_interference/__main__.py` — module execution entry point.
+- `benchmarks/benchmark_simulators.py` — multi-backend timing and regression gate.
+- `benchmarks/multinode_scaling.py` — process-based higher-qubit scaling benchmark.
+- `benchmarks/performance_budget.json` — CI backend runtime budgets.
+- `benchmarks/plot_benchmark.py` — benchmark JSON to PNG chart generator.
+- `benchmarks/trend_report.py` — baseline-to-candidate performance comparison.
+- `benchmarks/baselines/v0.2.0.json` — committed release performance baseline.
+- `tests/test_deutsch.py` — automated acceptance tests.
+- `tests/test_gates.py` — custom gate unit and integration tests.
+- `tests/test_benchmark.py` — benchmark backend checks.
+- `tests/test_scaling.py` — scaling circuit shape checks.
+- `tests/test_trend_report.py` — trend comparison and regression checks.
